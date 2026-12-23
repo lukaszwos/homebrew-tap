@@ -1,6 +1,6 @@
 cask "tillbrooklyn" do
-  version "1.2.0"
-  sha256 "f7a5d127de495f24516841a867adb920d270a7e85e02635e1cd9b70b070b6bdc"
+  version "1.3.0"
+  sha256 "e53cbc4645a3b754328a8723c5f728d249205df8dec19b43f8e99733e89e1138"
 
   url "https://wunderlab-dev.vercel.app/tillbrooklyn/Tillbrooklyn-#{version}.dmg"
   name "Tillbrooklyn"
